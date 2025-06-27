@@ -1,8 +1,8 @@
 # mumps: make uni more present and social
 
-**Event Series and Events**
+**Courses and Events**
 
-We distinguish between event series with (weekend seminars) and without (lectures, exercises, library) required presence. An event series is comprised of multiple events, each taking place on a specific date.
+We distinguish between courses with (weekend seminars) and without (lectures, exercises, library) required presence. A course is comprised of multiple events, each taking place at a specific time and date.
 
 *Creation*
 
